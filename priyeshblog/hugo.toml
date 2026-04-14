@@ -1,0 +1,4 @@
+baseURL = 'https://priyesh1202.github.io/'
+locale = 'en-us'
+title = "Priyesh's Blogs"
+theme = 'github-style'
